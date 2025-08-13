@@ -1,0 +1,28 @@
+# IDE files
+*.iml
+.idea/
+.DS_Store
+
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local config
+local.properties
+
+# NDK / Native build
+.externalNativeBuild/
+.cxx/
+
+# IntelliJ/Android Studio cache
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Generated files
+captures/
+outputs/
